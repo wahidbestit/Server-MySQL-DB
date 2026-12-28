@@ -1,0 +1,50 @@
+[
+    {
+        "id": "51ea9b5fb925",
+        "name": "lokal",
+        "host": "127.0.0.1",
+        "port": 3306,
+        "username": "root",
+        "pass_enc": "BxGbJUtP+a70JqvXXfkx3eFumYgdJlUYDxXXZYw8gJY=",
+        "database": "",
+        "color": "blue",
+        "created": "2026-12-19T02:35:05+00:00",
+        "lastUsed": null
+    },
+    {
+        "id": "71f7789be492",
+        "name": "lokal",
+        "host": "127.0.0.1",
+        "port": 3306,
+        "username": "root",
+        "pass_enc": "Ngb7a1ggJq1ZiNqPENJu+E9jytz2oGuuka0NqqeuxYg=",
+        "database": "",
+        "color": "blue",
+        "created": "2026-12-23T10:38:57+00:00",
+        "lastUsed": null
+    },
+    {
+        "id": "54d987ffc725",
+        "name": "lokal",
+        "host": "127.0.0.1",
+        "port": 3306,
+        "username": "root",
+        "pass_enc": "zovqO4cEhCAewpODinSG0/rGBrwm3AKNvzMzYmwKnpM=",
+        "database": "",
+        "color": "blue",
+        "created": "2026-12-23T13:42:09+00:00",
+        "lastUsed": null
+    },
+    {
+        "id": "9d74f92ec26e",
+        "name": "lokal",
+        "host": "127.0.0.1",
+        "port": 3306,
+        "username": "root",
+        "pass_enc": "3O/02X9cgTVwUGTTfXXeXtucVlRKzilrmv+QlBZ8nEk=",
+        "database": "",
+        "color": "blue",
+        "created": "2026-12-28T07:08:38+00:00",
+        "lastUsed": null
+    }
+]

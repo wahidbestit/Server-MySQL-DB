@@ -1,0 +1,10 @@
+{
+    "theme": "dark",
+    "page_size": 50,
+    "readonly_session": false,
+    "allow_multi": true,
+    "confirm_destruct": true,
+    "auto_backup_hint": true,
+    "last_conn": "",
+    "grid_compact": false
+}

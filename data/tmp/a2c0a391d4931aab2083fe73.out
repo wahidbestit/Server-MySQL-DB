@@ -1,0 +1,25 @@
+-- =========================================================================
+-- DBMaster Studio - Ekspor Database
+-- Database : zz_test_db
+-- Waktu    : 2026-12-18 14:53:04
+-- Host     : 127.0.0.1:3306
+-- =========================================================================
+SET NAMES utf8mb4;
+SET FOREIGN_KEY_CHECKS=0;
+SET SQL_MODE='NO_AUTO_VALUE_ON_ZERO';
+CREATE DATABASE IF NOT EXISTS `zz_test_db`;
+USE `zz_test_db`;
+
+-- ------------------------------ TABEL: users ------------------------------
+DROP TABLE IF EXISTS `users`;
+CREATE TABLE `users` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `email` varchar(100) NOT NULL,
+  `nama` varchar(100) DEFAULT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+INSERT INTO `users` (`id`, `email`, `nama`) VALUES
+(1, 'a@b.c\'; DROP DATABASE mysql; --', 'Budi');
+SET FOREIGN_KEY_CHECKS=1;
+
+-- Selesai: 2026-12-18 14:53:04

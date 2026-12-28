@@ -1,0 +1,11 @@
+-- =========================================================================
+-- DBMaster Studio - Ekspor Database
+-- Database : zz_test_db
+-- Waktu    : 2026-12-18 14:16:27
+-- Host     : 127.0.0.1:3306
+-- =========================================================================
+SET NAMES utf8mb4;
+SET FOREIGN_KEY_CHECKS=0;
+SET SQL_MODE='NO_AUTO_VALUE_ON_ZERO';
+CREATE DATABASE IF NOT EXISTS `zz_test_db`;
+USE `zz_test_db`;

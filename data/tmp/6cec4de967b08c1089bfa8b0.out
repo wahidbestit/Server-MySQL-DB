@@ -1,0 +1,2 @@
+id,email,nama
+1,"a@b.c'; DROP DATABASE mysql; --",Budi

@@ -1,0 +1,125 @@
+[2026-12-18 14:53:03] INFO  user.create | ip=127.0.0.1 | admin
+[2026-12-18 14:53:03] INFO  login.ok | ip=127.0.0.1 | admin {"ua":""}
+[2026-12-18 14:53:03] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-18 14:53:03] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-18 14:53:03] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-18 14:53:03] WARN  db.create | ip=127.0.0.1 | zz_test_db
+[2026-12-18 14:53:03] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-18 14:53:03] WARN  table.create | ip=127.0.0.1 | zz_test_db.users
+[2026-12-18 14:53:03] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-18 14:53:03] INFO  data.insert | ip=127.0.0.1 | zz_test_db.users
+[2026-12-18 14:53:03] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-18 14:53:03] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-18 14:53:03] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-18 14:53:03] WARN  sql.error | ip=127.0.0.1 | SQLSTATE[HY000]: General error: 1008 Can't drop database 'mysql'; database doesn't exist
+[2026-12-18 14:53:03] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-18 14:53:03] WARN  backup.create | ip=127.0.0.1 | zz_test_db file=zz_test_db_20261218_145303.sql.gz size=457 rows=1
+[2026-12-18 14:53:04] INFO  backup.download | ip=127.0.0.1 | zz_test_db_20261218_145303.sql.gz
+[2026-12-18 14:53:04] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-18 14:53:04] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-18 14:53:04] INFO  export.table | ip=127.0.0.1 | zz_test_db.users format=sql limit=0
+[2026-12-18 14:53:04] INFO  settings.save | ip=127.0.0.1 | {"readonly_session":true}
+[2026-12-18 14:53:04] INFO  settings.save | ip=127.0.0.1 | {"readonly_session":false}
+[2026-12-18 14:53:04] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-18 14:53:04] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-18 14:53:04] WARN  table.drop | ip=127.0.0.1 | zz_test_db.users
+[2026-12-18 14:53:04] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-18 14:53:04] WARN  db.drop | ip=127.0.0.1 | zz_test_db
+[2026-12-18 14:53:04] WARN  backup.delete | ip=127.0.0.1 | zz_test_db_20261218_145303.sql.gz
+[2026-12-18 11:34:25] INFO  user.create | ip=127.0.0.1 | wahid
+[2026-12-18 11:34:31] WARN  db.connect.fail | ip=127.0.0.1 | 127.0.0.1:3306 user=root :: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO)
+[2026-12-18 11:34:55] WARN  db.connect.fail | ip=127.0.0.1 | 127.0.0.1:3306 user=root :: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO)
+[2026-12-18 11:35:06] WARN  db.connect.fail | ip=127.0.0.1 | 127.0.0.1:3306 user=root :: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: YES)
+[2026-12-18 11:35:10] WARN  db.connect.fail | ip=127.0.0.1 | 127.0.0.1:3306 user=root :: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: YES)
+[2026-12-18 11:35:25] INFO  settings.save | ip=127.0.0.1 | {"theme":"light"}
+[2026-12-18 11:35:26] INFO  settings.save | ip=127.0.0.1 | {"theme":"dark"}
+[2026-12-18 11:35:56] WARN  db.connect.fail | ip=127.0.0.1 | 127.0.0.1:3306 user=root :: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO)
+[2026-12-18 11:39:47] WARN  sql.error | ip=127.0.0.1 | Belum ada koneksi database aktif.
+[2026-12-18 11:41:20] WARN  db.connect.fail | ip=127.0.0.1 | 127.0.0.1:3306 user=root :: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO)
+[2026-12-19 02:25:12] INFO  user.create | ip=127.0.0.1 | admin
+[2026-12-19 02:29:11] WARN  db.connect.fail | ip=127.0.0.1 | 127.0.0.1:3306 user=root :: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO)
+[2026-12-19 02:35:04] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 02:35:04] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 02:35:05] INFO  conn.create | ip=127.0.0.1 | lokal@127.0.0.1:3306
+[2026-12-19 02:35:05] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 02:35:23] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 02:35:32] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 02:35:33] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 02:35:34] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 02:35:34] ERROR api.fatal | ip=127.0.0.1 | PDOException: SQLSTATE[42S02]: Base table or view not found: 1109 Unknown table 'GLOBAL_VARIABLES' in information_schema @D:\Koding Tugas\Server MySQL DB\lib\Db.php:250
+[2026-12-19 02:35:36] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 02:36:01] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 02:36:07] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 02:36:10] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 02:36:24] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 02:36:29] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 02:36:40] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 02:36:47] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 03:04:12] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 03:04:12] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 03:04:26] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 03:04:31] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 03:04:37] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 03:04:41] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 03:04:41] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 03:04:41] ERROR api.fatal | ip=127.0.0.1 | PDOException: SQLSTATE[42S02]: Base table or view not found: 1109 Unknown table 'GLOBAL_VARIABLES' in information_schema @D:\Koding Tugas\Server MySQL DB\lib\Db.php:250
+[2026-12-19 03:04:46] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 03:04:46] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 03:04:46] ERROR api.fatal | ip=127.0.0.1 | PDOException: SQLSTATE[42S02]: Base table or view not found: 1109 Unknown table 'GLOBAL_VARIABLES' in information_schema @D:\Koding Tugas\Server MySQL DB\lib\Db.php:250
+[2026-12-19 03:04:51] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 03:04:51] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 03:04:51] ERROR api.fatal | ip=127.0.0.1 | PDOException: SQLSTATE[42S02]: Base table or view not found: 1109 Unknown table 'GLOBAL_VARIABLES' in information_schema @D:\Koding Tugas\Server MySQL DB\lib\Db.php:250
+[2026-12-19 03:07:29] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 03:07:29] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 03:07:29] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 03:07:29] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 03:07:34] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 03:07:34] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 03:07:35] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 03:07:36] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 03:07:36] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 03:07:37] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 03:07:37] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 03:07:40] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 03:07:41] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 03:07:41] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-19 03:07:43] INFO  settings.save | ip=127.0.0.1 | {"theme":"light"}
+[2026-12-19 03:07:45] INFO  settings.save | ip=127.0.0.1 | {"theme":"dark"}
+[2026-12-19 03:07:46] INFO  settings.save | ip=127.0.0.1 | {"theme":"light"}
+[2026-12-19 03:07:47] INFO  settings.save | ip=127.0.0.1 | {"theme":"dark"}
+[2026-12-23 10:38:29] INFO  login.ok | ip=127.0.0.1 | admin {"ua":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/159.0.0.0 Safari\/537.36"}
+[2026-12-23 10:38:52] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-23 10:38:53] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-23 10:38:57] INFO  conn.create | ip=127.0.0.1 | lokal@127.0.0.1:3306
+[2026-12-23 10:38:57] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-23 10:39:08] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-23 10:39:10] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-23 10:42:19] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-23 10:42:32] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-23 10:42:32] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-23 10:42:35] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-23 11:20:27] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-23 13:41:57] INFO  login.ok | ip=127.0.0.1 | admin {"ua":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/159.0.0.0 Safari\/537.36"}
+[2026-12-23 13:42:09] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-23 13:42:09] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-23 13:42:09] INFO  conn.create | ip=127.0.0.1 | lokal@127.0.0.1:3306
+[2026-12-23 13:42:09] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-23 13:42:18] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-23 13:42:26] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-23 13:42:26] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-23 13:43:56] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-23 13:44:03] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-23 13:44:07] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-23 13:44:07] ERROR api.fatal | ip=127.0.0.1 | PDOException: SQLSTATE[HY093]: Invalid parameter number @D:\Koding Tugas\Server MySQL DB\lib\Db.php:280
+[2026-12-23 13:44:20] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-23 13:44:22] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-23 13:44:23] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-23 13:44:25] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-23 13:44:25] ERROR api.fatal | ip=127.0.0.1 | PDOException: SQLSTATE[HY093]: Invalid parameter number @D:\Koding Tugas\Server MySQL DB\lib\Db.php:280
+[2026-12-28 07:08:22] INFO  login.ok | ip=127.0.0.1 | admin {"ua":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/159.0.0.0 Safari\/537.36"}
+[2026-12-28 07:08:26] WARN  db.connect.fail | ip=127.0.0.1 | 127.0.0.1:3306 user=root :: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO)
+[2026-12-28 07:08:31] WARN  db.connect.fail | ip=127.0.0.1 | 127.0.0.1:3306 user=root :: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO)
+[2026-12-28 07:08:37] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-28 07:08:37] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
+[2026-12-28 07:08:38] INFO  conn.create | ip=127.0.0.1 | lokal@127.0.0.1:3306
+[2026-12-28 07:08:38] INFO  db.connect.ok | ip=127.0.0.1 | 127.0.0.1:3306 user=root
